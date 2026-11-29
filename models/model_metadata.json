@@ -1,0 +1,1425 @@
+{
+ "city": "Islamabad",
+ "currency": "PKR",
+ "features": [
+  "property_type_clean",
+  "location_clean",
+  "area_marla",
+  "bedrooms",
+  "baths",
+  "latitude",
+  "longitude"
+ ],
+ "versions": {
+  "python": "3.12.3",
+  "scikit_learn": "1.9.1",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6"
+ },
+ "cleaning_funnel": {
+  "Islamabad rows": 37426,
+  "After removing missing/invalid": 37421,
+  "After coordinate validation": 37405,
+  "After duplicate removal": 27185,
+  "After outlier removal (final)": 26756
+ },
+ "location_coords": {
+  "12TH AVENUE": [
+   33.624151,
+   72.996002
+  ],
+  "7TH AVENUE": [
+   33.718646,
+   73.070927
+  ],
+  "9TH AVENUE": [
+   33.687809,
+   73.045263
+  ],
+  "ABDULLAH GARDEN": [
+   33.634774,
+   72.984152
+  ],
+  "AGHA SHAHI AVENUE": [
+   33.664925,
+   73.062354
+  ],
+  "AGHOSH": [
+   33.555916,
+   73.146372
+  ],
+  "AGRO FARMING SCHEME": [
+   33.762376,
+   73.236661
+  ],
+  "AHMED TOWN": [
+   33.531531,
+   72.831454
+  ],
+  "AIRLINE AVENUE": [
+   33.594532,
+   72.855749
+  ],
+  "AIRPORT AVENUE HOUSING SOCIETY": [
+   33.536143,
+   72.755002
+  ],
+  "AIRPORT ENCLAVE": [
+   33.598178,
+   72.852359
+  ],
+  "AIZA GARDEN": [
+   33.550364,
+   73.150396
+  ],
+  "AKBAR TOWN": [
+   33.722756,
+   73.077663
+  ],
+  "AL HUDA TOWN": [
+   33.641419,
+   73.197355
+  ],
+  "AL QAIM TOWN": [
+   33.646824,
+   73.112588
+  ],
+  "ALHAMRA AVENUE": [
+   33.624947,
+   73.257129
+  ],
+  "ALI PUR": [
+   33.644278,
+   73.173237
+  ],
+  "ALIPUR FARASH": [
+   33.65069,
+   73.202934
+  ],
+  "ARSALAN TOWN": [
+   33.642491,
+   73.213663
+  ],
+  "ATATURK AVENUE": [
+   33.725143,
+   73.09157
+  ],
+  "ATHAL": [
+   33.730882,
+   73.231434
+  ],
+  "ATOMIC ENERGY EMPLOYEE SOCIETY": [
+   33.480422,
+   73.201904
+  ],
+  "AZMAT TOWN": [
+   33.732727,
+   73.172035
+  ],
+  "B-17": [
+   33.68064,
+   72.822189
+  ],
+  "BAHRIA TOWN": [
+   33.692638,
+   73.215615
+  ],
+  "BANI GALA": [
+   33.713488,
+   73.16268
+  ],
+  "BHARA KAHU": [
+   33.737402,
+   73.179159
+  ],
+  "BLUE AREA": [
+   33.713845,
+   73.06097
+  ],
+  "BOKRA ROAD": [
+   33.628883,
+   73.000788
+  ],
+  "BURMA TOWN": [
+   33.643635,
+   73.125243
+  ],
+  "C-14": [
+   33.681537,
+   72.903889
+  ],
+  "C-18": [
+   33.668354,
+   72.826567
+  ],
+  "C-19": [
+   33.658424,
+   72.813134
+  ],
+  "CAPITAL ENCLAVE": [
+   33.578933,
+   73.15792
+  ],
+  "CBR TOWN": [
+   33.559385,
+   73.141265
+  ],
+  "CENTRAL AVENUE": [
+   33.604959,
+   72.840171
+  ],
+  "CHAK SHAHZAD": [
+   33.658353,
+   73.144054
+  ],
+  "CHATHA BAKHTAWAR": [
+   33.66647,
+   73.153934
+  ],
+  "CHATTAR": [
+   33.779609,
+   73.24023
+  ],
+  "CHIRAH": [
+   33.648973,
+   73.284686
+  ],
+  "CITY GARDEN": [
+   33.519143,
+   72.769285
+  ],
+  "D-12": [
+   33.701636,
+   72.948532
+  ],
+  "D-13": [
+   33.69453,
+   72.929385
+  ],
+  "D-14": [
+   33.70341,
+   72.926426
+  ],
+  "D-17": [
+   33.659746,
+   72.860341
+  ],
+  "D-18": [
+   33.653316,
+   72.839949
+  ],
+  "DHA DEFENCE": [
+   33.527944,
+   73.161392
+  ],
+  "DHOK CHAUDHRIAN": [
+   33.566573,
+   72.856436
+  ],
+  "DIPLOMATIC ENCLAVE": [
+   33.728873,
+   73.119628
+  ],
+  "E-11": [
+   33.698137,
+   72.978215
+  ],
+  "E-12": [
+   33.690281,
+   72.957788
+  ],
+  "E-14": [
+   33.66964,
+   72.923294
+  ],
+  "E-16": [
+   33.652816,
+   72.881885
+  ],
+  "E-18": [
+   33.631987,
+   72.853518
+  ],
+  "E-7": [
+   33.727409,
+   73.047581
+  ],
+  "EMAAR CANYON VIEWS": [
+   33.518929,
+   73.184692
+  ],
+  "EMBASSY ROAD": [
+   33.726669,
+   73.107083
+  ],
+  "ENGINEERING CO-OPERATIVE HOUSING (ECHS)": [
+   33.655924,
+   72.842209
+  ],
+  "F-10": [
+   33.691531,
+   73.005431
+  ],
+  "F-11": [
+   33.683532,
+   72.99041
+  ],
+  "F-15": [
+   33.639383,
+   72.918105
+  ],
+  "F-17": [
+   33.631987,
+   72.880297
+  ],
+  "F-6": [
+   33.730907,
+   73.074431
+  ],
+  "F-7": [
+   33.720413,
+   73.056493
+  ],
+  "F-8": [
+   33.713131,
+   73.038383
+  ],
+  "F-9": [
+   33.701493,
+   73.022861
+  ],
+  "FAISAL TOWN - F-18": [
+   33.616692,
+   72.858996
+  ],
+  "FATEH JANG ROAD": [
+   33.596402,
+   72.828245
+  ],
+  "FECHS": [
+   33.572008,
+   73.174596
+  ],
+  "FEDERAL GOVERNMENT EMPLOYEES HOUSING FOUNDATION": [
+   33.674432,
+   73.025207
+  ],
+  "FRASH TOWN": [
+   33.652051,
+   73.203666
+  ],
+  "G-10": [
+   33.676104,
+   73.013842
+  ],
+  "G-11": [
+   33.669533,
+   73.000073
+  ],
+  "G-12": [
+   33.659496,
+   72.981019
+  ],
+  "G-13": [
+   33.650065,
+   72.963681
+  ],
+  "G-14": [
+   33.641955,
+   72.952859
+  ],
+  "G-15": [
+   33.631486,
+   72.926559
+  ],
+  "G-16": [
+   33.625197,
+   72.912827
+  ],
+  "G-5": [
+   33.721805,
+   73.09792
+  ],
+  "G-6": [
+   33.713238,
+   73.084788
+  ],
+  "G-7": [
+   33.705313,
+   73.067193
+  ],
+  "G-8": [
+   33.697423,
+   73.049555
+  ],
+  "G-9": [
+   33.68946,
+   73.031445
+  ],
+  "GARDEN TOWN": [
+   33.636132,
+   73.113921
+  ],
+  "GHAURI TOWN": [
+   33.619335,
+   73.130665
+  ],
+  "GOLRA MOR": [
+   33.625639,
+   72.969872
+  ],
+  "GOLRA ROAD": [
+   33.677901,
+   72.956535
+  ],
+  "GREEN AVENUE": [
+   33.668941,
+   73.151413
+  ],
+  "GREEN HILLS HOUSING SCHEME": [
+   33.782748,
+   73.235124
+  ],
+  "GT ROAD": [
+   33.523954,
+   73.149059
+  ],
+  "GULBERG": [
+   33.60983,
+   73.170133
+  ],
+  "GULSHAN-E-KHUDADAD": [
+   33.626837,
+   72.98273
+  ],
+  "H-11": [
+   33.651744,
+   73.009579
+  ],
+  "H-12": [
+   33.641781,
+   72.981633
+  ],
+  "H-13": [
+   33.637489,
+   72.972193
+  ],
+  "H-15": [
+   33.623339,
+   72.93889
+  ],
+  "H-8": [
+   33.67964,
+   73.068867
+  ],
+  "H-9": [
+   33.677211,
+   73.047752
+  ],
+  "I-10": [
+   33.646421,
+   73.035995
+  ],
+  "I-11": [
+   33.633018,
+   73.019991
+  ],
+  "I-12": [
+   33.629628,
+   73.002419
+  ],
+  "I-13": [
+   33.621213,
+   72.995331
+  ],
+  "I-14": [
+   33.609902,
+   72.967386
+  ],
+  "I-16": [
+   33.598499,
+   72.935607
+  ],
+  "I-8": [
+   33.668497,
+   73.07416
+  ],
+  "I-9": [
+   33.656495,
+   73.05459
+  ],
+  "IBN-E-SINA ROAD": [
+   33.687434,
+   73.016574
+  ],
+  "IJP ROAD": [
+   33.635399,
+   73.032571
+  ],
+  "IQBAL TOWN": [
+   33.647564,
+   73.104529
+  ],
+  "ISLAMABAD - MURREE EXPRESSWAY": [
+   33.78771,
+   73.272972
+  ],
+  "ISLAMABAD ENCLAVE": [
+   33.689522,
+   73.265803
+  ],
+  "ISLAMABAD EXPRESSWAY": [
+   33.632166,
+   73.111507
+  ],
+  "ISLAMABAD HIGHWAY": [
+   33.68272,
+   73.073384
+  ],
+  "ISLAMABAD VIEW VALLEY": [
+   33.489352,
+   72.72696
+  ],
+  "ISLAMABAD, ISLAMABAD CAPITAL": [
+   33.749464,
+   73.061142
+  ],
+  "JAGIOT ROAD": [
+   33.676393,
+   73.214595
+  ],
+  "JAPAN ROAD": [
+   33.568905,
+   73.22962
+  ],
+  "JHANG SYEDAN": [
+   33.643983,
+   73.208041
+  ],
+  "JHANGI SYEDAN": [
+   33.624658,
+   72.943627
+  ],
+  "JINNAH AVENUE": [
+   33.709454,
+   73.055434
+  ],
+  "JUDICIAL TOWN": [
+   33.796411,
+   73.249746
+  ],
+  "KAHUTA ROAD": [
+   33.526585,
+   73.470111
+  ],
+  "KAHUTA TRIANGLE INDUSTRIAL AREA": [
+   33.543557,
+   73.150255
+  ],
+  "KARAKORAM DIPLOMATIC ENCLAVE": [
+   33.724426,
+   73.120331
+  ],
+  "KARAKORAM ENCLAVE 1": [
+   33.681755,
+   72.985775
+  ],
+  "KASHMIR HIGHWAY": [
+   33.600313,
+   72.888376
+  ],
+  "KHANNA PUL": [
+   33.629662,
+   73.112268
+  ],
+  "KHAYABAN-E-IQBAL": [
+   33.699261,
+   73.000481
+  ],
+  "KORAL CHOWK": [
+   33.604816,
+   73.130286
+  ],
+  "KORAL TOWN": [
+   33.602038,
+   73.141966
+  ],
+  "KORANG ROAD": [
+   33.647328,
+   73.037486
+  ],
+  "KORANG TOWN": [
+   33.579034,
+   73.139591
+  ],
+  "KURI": [
+   33.672181,
+   73.178586
+  ],
+  "KURI MODEL TOWN": [
+   33.681952,
+   73.184137
+  ],
+  "KURI ROAD": [
+   33.678171,
+   73.162161
+  ],
+  "LAWYERS SOCIETY": [
+   33.548369,
+   73.095081
+  ],
+  "LEHTARAR ROAD": [
+   33.639311,
+   73.148646
+  ],
+  "MADINA TOWN": [
+   33.583344,
+   73.151583
+  ],
+  "MALOT": [
+   33.706436,
+   73.210916
+  ],
+  "MALPUR": [
+   33.728623,
+   73.145914
+  ],
+  "MARGALLA TOWN": [
+   33.668854,
+   73.106169
+  ],
+  "MARWA TOWN": [
+   33.62902,
+   73.152889
+  ],
+  "MEHERBAN COLONY": [
+   33.659174,
+   73.150363
+  ],
+  "MODEL TOWN": [
+   33.704801,
+   73.225157
+  ],
+  "MOTORWAY CHOWK": [
+   33.631691,
+   72.938467
+  ],
+  "MULTI RESIDENCIA & ORCHARDS": [
+   33.718083,
+   72.705518
+  ],
+  "MUMTAZ CITY": [
+   33.589205,
+   72.860634
+  ],
+  "MURREE ROAD": [
+   33.76201,
+   73.217792
+  ],
+  "NATIONAL POLICE FOUNDATION": [
+   33.700462,
+   72.981226
+  ],
+  "NATIONAL POLICE FOUNDATION O-9": [
+   33.570792,
+   73.13251
+  ],
+  "NATIONAL TOWN": [
+   33.535851,
+   73.056784
+  ],
+  "NAVAL ANCHORAGE": [
+   33.573009,
+   73.198629
+  ],
+  "NAVAL FARMS HOUSING SCHEME": [
+   33.721306,
+   73.217903
+  ],
+  "NAZIM-UD-DIN ROAD": [
+   33.686443,
+   73.011948
+  ],
+  "NEW AIRPORT TOWN": [
+   33.536975,
+   72.866518
+  ],
+  "NEW SHAKRIAL": [
+   33.640419,
+   73.110943
+  ],
+  "NHA HOUSING SOCIETY": [
+   33.543684,
+   73.213234
+  ],
+  "NIH COLONY": [
+   33.679961,
+   73.147874
+  ],
+  "OPF VALLEY": [
+   33.582412,
+   73.241898
+  ],
+  "ORCHARD SCHEME": [
+   33.675997,
+   73.10066
+  ],
+  "OTHERS": [
+   33.7294,
+   73.0931
+  ],
+  "PAEC EMPLOYEES COOPERATIVE HOUSING SOCIETY": [
+   33.480561,
+   73.205827
+  ],
+  "PAF TARNOL": [
+   33.605559,
+   72.846068
+  ],
+  "PAKISTAN INTELLIGENCE BUREAU HOUSING SOCIETY": [
+   33.613451,
+   73.173232
+  ],
+  "PAKISTAN TOWN": [
+   33.575405,
+   73.143325
+  ],
+  "PARK ENCLAVE": [
+   33.671497,
+   73.16627
+  ],
+  "PARK ROAD": [
+   33.66789,
+   73.149333
+  ],
+  "PARK VIEW CITY": [
+   33.720586,
+   73.222006
+  ],
+  "PARTAL TOWN": [
+   33.640991,
+   73.20405
+  ],
+  "PECHS": [
+   33.58571,
+   72.828858
+  ],
+  "PHULGRAN": [
+   33.733441,
+   73.204446
+  ],
+  "PINDORIAN": [
+   33.64595,
+   73.117622
+  ],
+  "PIR SOHAWA": [
+   33.806977,
+   73.128156
+  ],
+  "POLICE FOUNDATION HOUSING SOCIETY": [
+   33.474215,
+   73.198686
+  ],
+  "PTV COLONY": [
+   33.740507,
+   73.196239
+  ],
+  "PWD HOUSING SCHEME": [
+   33.570792,
+   73.145256
+  ],
+  "PWD ROAD": [
+   33.567125,
+   73.134901
+  ],
+  "QUTBAL TOWN": [
+   33.628058,
+   73.127508
+  ],
+  "RAJA AKHTAR ROAD": [
+   33.746452,
+   73.200963
+  ],
+  "RAWAL ENCLAVE": [
+   33.673231,
+   73.267731
+  ],
+  "RAWAL TOWN": [
+   33.686032,
+   73.117268
+  ],
+  "RIVER GARDEN": [
+   33.551696,
+   73.166027
+  ],
+  "ROYAL AVENUE": [
+   33.657541,
+   73.161258
+  ],
+  "ROYAL CITY": [
+   33.646113,
+   73.236695
+  ],
+  "SANGJANI": [
+   33.674783,
+   72.847924
+  ],
+  "SARAI KHARBUZA": [
+   33.680988,
+   72.905316
+  ],
+  "SEHALA FARM HOUSE": [
+   33.577969,
+   73.280159
+  ],
+  "SHAH ALLAH DITTA": [
+   33.712988,
+   72.921281
+  ],
+  "SHAH DARA": [
+   33.779001,
+   73.169529
+  ],
+  "SHAHEEN TOWN": [
+   33.641747,
+   73.217908
+  ],
+  "SHAHPUR": [
+   33.742738,
+   73.214865
+  ],
+  "SHEHZAD TOWN": [
+   33.671872,
+   73.140278
+  ],
+  "SIHALA": [
+   33.545091,
+   73.196883
+  ],
+  "SIHALA VALLEY": [
+   33.551548,
+   73.212615
+  ],
+  "SIMLY DAM ROAD": [
+   33.714845,
+   73.238712
+  ],
+  "SOAN GARDEN": [
+   33.564427,
+   73.157101
+  ],
+  "SOHAN VALLEY": [
+   33.649494,
+   73.104401
+  ],
+  "SPRING VALLEY": [
+   33.73478,
+   73.195541
+  ],
+  "SWAN GARDEN": [
+   33.564785,
+   73.157001
+  ],
+  "TARAMRRI": [
+   33.64192,
+   73.165727
+  ],
+  "TARLAI": [
+   33.640276,
+   73.153925
+  ],
+  "TARNOL": [
+   33.650065,
+   72.90699
+  ],
+  "THALIAN": [
+   33.542908,
+   72.914279
+  ],
+  "THANDA PANI": [
+   33.648957,
+   73.219124
+  ],
+  "THE SPRINGS": [
+   33.615388,
+   73.119838
+  ],
+  "TOP CITY 1": [
+   33.587954,
+   72.86725
+  ],
+  "TUMAIR": [
+   33.673918,
+   73.287952
+  ],
+  "UNIVERSITY TOWN": [
+   33.586238,
+   72.887506
+  ],
+  "VICTORIA HEIGHTS": [
+   33.652644,
+   73.098387
+  ],
+  "WAPDA TOWN": [
+   33.658514,
+   72.81322
+  ],
+  "ZARAJ HOUSING SCHEME": [
+   33.513454,
+   73.151522
+  ],
+  "ZERO POINT": [
+   33.693798,
+   73.06513
+  ],
+  "ZONE 5": [
+   33.574998,
+   73.315366
+  ]
+ },
+ "purposes": {
+  "For Sale": {
+   "model_file": "sale_model.joblib",
+   "selected_model": "HistGradientBoosting",
+   "n_rows": 12206,
+   "n_train": 9764,
+   "n_test": 2442,
+   "test_metrics": {
+    "MAE": 5464744.701191124,
+    "RMSE": 14277637.437149644,
+    "R2": 0.8639452131756113,
+    "R2_log": 0.9335309850906367,
+    "MdAPE_%": 11.58581531765616,
+    "RMSLE": 0.2679131039398977
+   },
+   "unseen_location_cv": {
+    "MAE": 9651068.476085166,
+    "RMSE": 20218248.683663193,
+    "R2": 0.7594692541812518,
+    "R2_log": 0.7979011736078306,
+    "MdAPE_%": 28.989941906468008,
+    "RMSLE": 0.47033542868474426
+   },
+   "error_ratio_quantiles": {
+    "q10": 0.7717405760127696,
+    "q25": 0.8985911467625385,
+    "q75": 1.1338850931694937,
+    "q90": 1.2979916872392459
+   },
+   "location_counts": {
+    "DHA DEFENCE": 1152,
+    "G-13": 717,
+    "E-11": 631,
+    "BAHRIA TOWN": 621,
+    "G-11": 538,
+    "F-11": 527,
+    "GHAURI TOWN": 509,
+    "G-15": 372,
+    "F-10": 371,
+    "I-8": 368,
+    "GULBERG": 346,
+    "SOAN GARDEN": 337,
+    "BANI GALA": 317,
+    "B-17": 310,
+    "I-10": 264,
+    "F-8": 262,
+    "BHARA KAHU": 223,
+    "G-9": 219,
+    "G-10": 207,
+    "H-13": 203,
+    "F-7": 199,
+    "CBR TOWN": 179,
+    "PWD HOUSING SCHEME": 176,
+    "D-12": 167,
+    "D-17": 163,
+    "PAKISTAN TOWN": 157,
+    "F-6": 130,
+    "F-17": 121,
+    "FECHS": 119,
+    "NATIONAL POLICE FOUNDATION O-9": 95,
+    "KORANG TOWN": 84,
+    "G-8": 81,
+    "I-14": 81,
+    "RIVER GARDEN": 64,
+    "NAVAL ANCHORAGE": 58,
+    "BURMA TOWN": 54,
+    "G-14": 54,
+    "I-9": 53,
+    "DIPLOMATIC ENCLAVE": 49,
+    "ZARAJ HOUSING SCHEME": 46,
+    "G-6": 46,
+    "LEHTARAR ROAD": 44,
+    "ISLAMABAD EXPRESSWAY": 42,
+    "CHAK SHAHZAD": 40,
+    "CHATHA BAKHTAWAR": 39,
+    "SHAHEEN TOWN": 38,
+    "KURI ROAD": 37,
+    "NATIONAL POLICE FOUNDATION": 36,
+    "E-7": 34,
+    "GREEN AVENUE": 32,
+    "ALI PUR": 30,
+    "JHANGI SYEDAN": 30,
+    "ISLAMABAD HIGHWAY": 29,
+    "KASHMIR HIGHWAY": 28,
+    "TARNOL": 27,
+    "ALIPUR FARASH": 27,
+    "TARLAI": 26,
+    "SIMLY DAM ROAD": 26,
+    "FAISAL TOWN - F-18": 26,
+    "ISLAMABAD - MURREE EXPRESSWAY": 25,
+    "EMAAR CANYON VIEWS": 24,
+    "PWD ROAD": 24,
+    "KHANNA PUL": 23,
+    "TARAMRRI": 23,
+    "I-13": 22,
+    "I-12": 20,
+    "ARSALAN TOWN": 20,
+    "MARGALLA TOWN": 20,
+    "KORAL CHOWK": 20,
+    "THANDA PANI": 20,
+    "PARK ROAD": 20,
+    "SWAN GARDEN": 19,
+    "F-15": 19,
+    "G-7": 18,
+    "I-11": 18,
+    "SHAH ALLAH DITTA": 17,
+    "PIR SOHAWA": 17,
+    "GT ROAD": 17,
+    "I-16": 15,
+    "E-18": 15,
+    "BLUE AREA": 14,
+    "MOTORWAY CHOWK": 14,
+    "MARWA TOWN": 14,
+    "KARAKORAM DIPLOMATIC ENCLAVE": 14,
+    "JHANG SYEDAN": 13,
+    "ROYAL AVENUE": 13,
+    "THE SPRINGS": 12,
+    "GARDEN TOWN": 11,
+    "KORAL TOWN": 11,
+    "GULSHAN-E-KHUDADAD": 11,
+    "C-18": 11,
+    "NAVAL FARMS HOUSING SCHEME": 11,
+    "CHATTAR": 11,
+    "PARK VIEW CITY": 10,
+    "PAEC EMPLOYEES COOPERATIVE HOUSING SOCIETY": 9,
+    "GOLRA MOR": 9,
+    "MADINA TOWN": 9,
+    "E-14": 8,
+    "MEHERBAN COLONY": 8,
+    "MULTI RESIDENCIA & ORCHARDS": 8,
+    "SOHAN VALLEY": 8,
+    "FATEH JANG ROAD": 8,
+    "H-15": 7,
+    "E-16": 7,
+    "SHAHPUR": 7,
+    "SPRING VALLEY": 7,
+    "RAWAL TOWN": 7,
+    "SHEHZAD TOWN": 7,
+    "TOP CITY 1": 7,
+    "OTHERS": 7,
+    "JINNAH AVENUE": 6,
+    "H-12": 6,
+    "AL HUDA TOWN": 6,
+    "QUTBAL TOWN": 6,
+    "IJP ROAD": 6,
+    "IQBAL TOWN": 6,
+    "NEW SHAKRIAL": 6,
+    "SARAI KHARBUZA": 6,
+    "ABDULLAH GARDEN": 6,
+    "MURREE ROAD": 6,
+    "9TH AVENUE": 6,
+    "D-18": 6,
+    "AGHOSH": 5,
+    "7TH AVENUE": 5,
+    "ROYAL CITY": 5,
+    "AIRPORT ENCLAVE": 5,
+    "FRASH TOWN": 5,
+    "MUMTAZ CITY": 5,
+    "PINDORIAN": 5,
+    "POLICE FOUNDATION HOUSING SOCIETY": 5,
+    "D-13": 4,
+    "D-14": 4,
+    "PARTAL TOWN": 4,
+    "G-16": 4,
+    "CAPITAL ENCLAVE": 3,
+    "H-9": 3,
+    "GOLRA ROAD": 3,
+    "JUDICIAL TOWN": 3,
+    "PHULGRAN": 3,
+    "ZERO POINT": 3,
+    "ATHAL": 3,
+    "TUMAIR": 3,
+    "NIH COLONY": 3,
+    "RAJA AKHTAR ROAD": 3,
+    "UNIVERSITY TOWN": 3,
+    "G-5": 3,
+    "AIRPORT AVENUE HOUSING SOCIETY": 3,
+    "DHOK CHAUDHRIAN": 3,
+    "PAKISTAN INTELLIGENCE BUREAU HOUSING SOCIETY": 3,
+    "G-12": 2,
+    "WAPDA TOWN": 2,
+    "THALIAN": 2,
+    "PECHS": 2,
+    "JAPAN ROAD": 2,
+    "KURI": 2,
+    "E-12": 2,
+    "SHAH DARA": 2,
+    "RAWAL ENCLAVE": 2,
+    "AZMAT TOWN": 2,
+    "ORCHARD SCHEME": 2,
+    "H-11": 2,
+    "ZONE 5": 2,
+    "KURI MODEL TOWN": 2,
+    "SANGJANI": 2,
+    "EMBASSY ROAD": 2,
+    "ENGINEERING CO-OPERATIVE HOUSING (ECHS)": 2,
+    "MODEL TOWN": 2,
+    "F-9": 1,
+    "SIHALA": 1,
+    "PAF TARNOL": 1,
+    "LAWYERS SOCIETY": 1,
+    "MALOT": 1,
+    "SEHALA FARM HOUSE": 1,
+    "AL QAIM TOWN": 1,
+    "ATOMIC ENERGY EMPLOYEE SOCIETY": 1,
+    "C-19": 1,
+    "JAGIOT ROAD": 1,
+    "CITY GARDEN": 1,
+    "PTV COLONY": 1,
+    "CHIRAH": 1,
+    "AIZA GARDEN": 1,
+    "OPF VALLEY": 1,
+    "ISLAMABAD, ISLAMABAD CAPITAL": 1,
+    "ALHAMRA AVENUE": 1,
+    "ISLAMABAD VIEW VALLEY": 1,
+    "AGRO FARMING SCHEME": 1,
+    "KARAKORAM ENCLAVE 1": 1,
+    "KAHUTA ROAD": 1,
+    "12TH AVENUE": 1,
+    "AHMED TOWN": 1,
+    "KORANG ROAD": 1,
+    "AIRLINE AVENUE": 1,
+    "SIHALA VALLEY": 1,
+    "BOKRA ROAD": 1
+   },
+   "property_type_counts": {
+    "House": 9105,
+    "Flat": 2874,
+    "Farm House": 186,
+    "Penthouse": 24,
+    "Room": 8,
+    "Upper Portion": 5,
+    "Lower Portion": 4
+   },
+   "area_p01": 1.8,
+   "area_p99": 89.90000000000146,
+   "price_p01": 2152500.0,
+   "price_p99": 210000000.0,
+   "max_bedrooms": 16,
+   "max_baths": 12,
+   "model_comparison": [
+    {
+     "Model": "Ridge Regression (baseline)",
+     "CV RMSLE": null,
+     "MAE": 9794600.496074496,
+     "RMSE": 20653679.80193066,
+     "R2": 0.7152944017,
+     "R2_log": 0.7871515787,
+     "MdAPE_%": 28.5201119662,
+     "RMSLE": 0.4794237575
+    },
+    {
+     "Model": "Random Forest",
+     "CV RMSLE": 0.2770038599,
+     "MAE": 5577404.334248172,
+     "RMSE": 14761701.477859112,
+     "R2": 0.8545633159,
+     "R2_log": 0.9242501511,
+     "MdAPE_%": 11.7869937775,
+     "RMSLE": 0.2860060501
+    },
+    {
+     "Model": "Extra Trees",
+     "CV RMSLE": 0.2825795854,
+     "MAE": 5871953.455502188,
+     "RMSE": 16283603.47872377,
+     "R2": 0.8230289759,
+     "R2_log": 0.9227219879,
+     "MdAPE_%": 11.6635813513,
+     "RMSLE": 0.2888765612
+    },
+    {
+     "Model": "Gradient Boosting",
+     "CV RMSLE": 0.2766942041,
+     "MAE": 5779065.643403984,
+     "RMSE": 13930332.238116698,
+     "R2": 0.8704838052,
+     "R2_log": 0.9260850391,
+     "MdAPE_%": 13.5084324379,
+     "RMSLE": 0.282520854
+    },
+    {
+     "Model": "HistGradientBoosting",
+     "CV RMSLE": 0.2750127205,
+     "MAE": 5464744.701191124,
+     "RMSE": 14277637.437149644,
+     "R2": 0.8639452132,
+     "R2_log": 0.9335309851,
+     "MdAPE_%": 11.5858153177,
+     "RMSLE": 0.2679131039
+    }
+   ]
+  },
+  "For Rent": {
+   "model_file": "rent_model.joblib",
+   "selected_model": "HistGradientBoosting",
+   "n_rows": 14550,
+   "n_train": 11640,
+   "n_test": 2910,
+   "test_metrics": {
+    "MAE": 26925.63382436965,
+    "RMSE": 83771.47527092743,
+    "R2": 0.7252901144249326,
+    "R2_log": 0.9100631726860973,
+    "MdAPE_%": 14.334612986673697,
+    "RMSLE": 0.2796766305465229
+   },
+   "unseen_location_cv": {
+    "MAE": 36239.378740730026,
+    "RMSE": 89082.20351975008,
+    "R2": 0.6718303335286101,
+    "R2_log": 0.7747435764427227,
+    "MdAPE_%": 24.971980979872377,
+    "RMSLE": 0.44225522117976257
+   },
+   "error_ratio_quantiles": {
+    "q10": 0.7287125640228771,
+    "q25": 0.8620988874329465,
+    "q75": 1.1448461584450023,
+    "q90": 1.340571246194367
+   },
+   "location_counts": {
+    "E-11": 1537,
+    "DHA DEFENCE": 1106,
+    "F-11": 984,
+    "G-13": 938,
+    "I-8": 909,
+    "F-10": 822,
+    "G-11": 754,
+    "F-8": 733,
+    "F-7": 714,
+    "I-10": 468,
+    "G-15": 452,
+    "F-6": 450,
+    "BANI GALA": 449,
+    "BAHRIA TOWN": 396,
+    "G-10": 344,
+    "G-9": 292,
+    "GHAURI TOWN": 251,
+    "SOAN GARDEN": 248,
+    "PWD HOUSING SCHEME": 228,
+    "D-12": 197,
+    "FECHS": 153,
+    "PAKISTAN TOWN": 116,
+    "E-7": 110,
+    "NATIONAL POLICE FOUNDATION O-9": 106,
+    "B-17": 105,
+    "DIPLOMATIC ENCLAVE": 104,
+    "NAVAL ANCHORAGE": 87,
+    "G-6": 82,
+    "KORANG TOWN": 81,
+    "CBR TOWN": 76,
+    "G-14": 76,
+    "H-13": 74,
+    "G-8": 67,
+    "BHARA KAHU": 60,
+    "MARGALLA TOWN": 56,
+    "F-17": 55,
+    "I-9": 52,
+    "D-17": 48,
+    "GREEN AVENUE": 46,
+    "CHATHA BAKHTAWAR": 41,
+    "7TH AVENUE": 39,
+    "NATIONAL POLICE FOUNDATION": 34,
+    "I-14": 34,
+    "F-15": 31,
+    "CHAK SHAHZAD": 27,
+    "SHEHZAD TOWN": 23,
+    "G-16": 22,
+    "PWD ROAD": 22,
+    "KARAKORAM DIPLOMATIC ENCLAVE": 21,
+    "ZARAJ HOUSING SCHEME": 19,
+    "ISLAMABAD EXPRESSWAY": 18,
+    "LEHTARAR ROAD": 18,
+    "9TH AVENUE": 17,
+    "GULBERG": 17,
+    "G-7": 14,
+    "KURI ROAD": 14,
+    "G-5": 14,
+    "KORANG ROAD": 11,
+    "TARLAI": 10,
+    "TARNOL": 10,
+    "TARAMRRI": 10,
+    "RIVER GARDEN": 9,
+    "I-13": 9,
+    "SWAN GARDEN": 9,
+    "PARK ROAD": 8,
+    "BLUE AREA": 8,
+    "KORAL CHOWK": 7,
+    "JHANGI SYEDAN": 7,
+    "BURMA TOWN": 7,
+    "ROYAL AVENUE": 7,
+    "EMAAR CANYON VIEWS": 7,
+    "RAWAL TOWN": 6,
+    "SHAHPUR": 6,
+    "SHAHEEN TOWN": 5,
+    "THE SPRINGS": 5,
+    "ALI PUR": 5,
+    "MEHERBAN COLONY": 5,
+    "CHATTAR": 5,
+    "JHANG SYEDAN": 5,
+    "GULSHAN-E-KHUDADAD": 5,
+    "IJP ROAD": 4,
+    "MADINA TOWN": 4,
+    "PAF TARNOL": 4,
+    "D-18": 4,
+    "KHANNA PUL": 4,
+    "ISLAMABAD - MURREE EXPRESSWAY": 4,
+    "PIR SOHAWA": 4,
+    "KORAL TOWN": 4,
+    "I-11": 3,
+    "NIH COLONY": 3,
+    "ZERO POINT": 3,
+    "IBN-E-SINA ROAD": 3,
+    "ABDULLAH GARDEN": 3,
+    "ROYAL CITY": 3,
+    "ALIPUR FARASH": 2,
+    "SPRING VALLEY": 2,
+    "12TH AVENUE": 2,
+    "AL HUDA TOWN": 2,
+    "THANDA PANI": 2,
+    "SIMLY DAM ROAD": 2,
+    "JUDICIAL TOWN": 2,
+    "AGHA SHAHI AVENUE": 2,
+    "ISLAMABAD HIGHWAY": 2,
+    "G-12": 2,
+    "ORCHARD SCHEME": 2,
+    "GOLRA MOR": 2,
+    "KAHUTA TRIANGLE INDUSTRIAL AREA": 2,
+    "NEW SHAKRIAL": 2,
+    "NAZIM-UD-DIN ROAD": 2,
+    "MOTORWAY CHOWK": 2,
+    "GT ROAD": 2,
+    "MURREE ROAD": 2,
+    "KASHMIR HIGHWAY": 2,
+    "E-18": 2,
+    "GARDEN TOWN": 2,
+    "DHOK CHAUDHRIAN": 2,
+    "ENGINEERING CO-OPERATIVE HOUSING (ECHS)": 2,
+    "OTHERS": 2,
+    "F-9": 1,
+    "RAWAL ENCLAVE": 1,
+    "GREEN HILLS HOUSING SCHEME": 1,
+    "AGHOSH": 1,
+    "CAPITAL ENCLAVE": 1,
+    "AZMAT TOWN": 1,
+    "ISLAMABAD ENCLAVE": 1,
+    "C-14": 1,
+    "ATATURK AVENUE": 1,
+    "BOKRA ROAD": 1,
+    "PARK ENCLAVE": 1,
+    "E-12": 1,
+    "AKBAR TOWN": 1,
+    "FEDERAL GOVERNMENT EMPLOYEES HOUSING FOUNDATION": 1,
+    "AL QAIM TOWN": 1,
+    "SHAH ALLAH DITTA": 1,
+    "E-14": 1,
+    "NATIONAL TOWN": 1,
+    "VICTORIA HEIGHTS": 1,
+    "SOHAN VALLEY": 1,
+    "NEW AIRPORT TOWN": 1,
+    "TOP CITY 1": 1,
+    "H-12": 1,
+    "AIRPORT AVENUE HOUSING SOCIETY": 1,
+    "EMBASSY ROAD": 1,
+    "KHAYABAN-E-IQBAL": 1,
+    "GOLRA ROAD": 1,
+    "POLICE FOUNDATION HOUSING SOCIETY": 1,
+    "NHA HOUSING SOCIETY": 1,
+    "CENTRAL AVENUE": 1,
+    "QUTBAL TOWN": 1,
+    "H-8": 1,
+    "RAJA AKHTAR ROAD": 1,
+    "MALPUR": 1,
+    "ARSALAN TOWN": 1
+   },
+   "property_type_counts": {
+    "House": 5424,
+    "Upper Portion": 3452,
+    "Lower Portion": 2792,
+    "Flat": 2489,
+    "Room": 340,
+    "Farm House": 31,
+    "Penthouse": 22
+   },
+   "area_p01": 1.3,
+   "area_p99": 48.0,
+   "price_p01": 12000.0,
+   "price_p99": 745100.0000000022,
+   "max_bedrooms": 21,
+   "max_baths": 13,
+   "model_comparison": [
+    {
+     "Model": "Ridge Regression (baseline)",
+     "CV RMSLE": null,
+     "MAE": 36724.1456357713,
+     "RMSE": 102488.9812119956,
+     "R2": 0.5888159,
+     "R2_log": 0.8249044437,
+     "MdAPE_%": 22.2506481142,
+     "RMSLE": 0.3902338688
+    },
+    {
+     "Model": "Random Forest",
+     "CV RMSLE": 0.2849255823,
+     "MAE": 27238.1843653903,
+     "RMSE": 85045.7777564188,
+     "R2": 0.716868966,
+     "R2_log": 0.9087032955,
+     "MdAPE_%": 14.5299835123,
+     "RMSLE": 0.2817831034
+    },
+    {
+     "Model": "Extra Trees",
+     "CV RMSLE": 0.2863197078,
+     "MAE": 27510.5034611486,
+     "RMSE": 86040.4689033509,
+     "R2": 0.7102072623,
+     "R2_log": 0.907343219,
+     "MdAPE_%": 14.096844729,
+     "RMSLE": 0.2838742511
+    },
+    {
+     "Model": "Gradient Boosting",
+     "CV RMSLE": 0.2826133911,
+     "MAE": 27304.5822384372,
+     "RMSE": 83285.3974006,
+     "R2": 0.7284688336,
+     "R2_log": 0.9095198244,
+     "MdAPE_%": 14.625080542,
+     "RMSLE": 0.2805201837
+    },
+    {
+     "Model": "HistGradientBoosting",
+     "CV RMSLE": 0.2787155479,
+     "MAE": 26925.6338243696,
+     "RMSE": 83771.4752709274,
+     "R2": 0.7252901144,
+     "R2_log": 0.9100631727,
+     "MdAPE_%": 14.3346129867,
+     "RMSLE": 0.2796766305
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "as_of": "2026-11",
+ "base_period": "Jun-Jul 2019 (dataset listings)",
+ "method": "Zameen Price Index (Jun-Sep 2026) vs 2019 dataset, same location and size bucket; medians; location factors shrunk towards the global factor in log space.",
+ "cpi_factor": 2.41,
+ "usd_factor": 1.852,
+ "shrink_n0": 3,
+ "For Sale": {
+  "low": 2.02,
+  "mid": 2.4,
+  "high": 2.78,
+  "n_pairs": 23,
+  "islamabad_wide_check": {
+   "5": 2.681,
+   "10": 2.183,
+   "20": 2.394
+  },
+  "locations": {
+   "BAHRIA TOWN": {
+    "k_observed": 1.99,
+    "pairs": 3
+   },
+   "DHA DEFENCE": {
+    "k_observed": 2.55,
+    "pairs": 3
+   },
+   "E-11": {
+    "k_observed": 2.027,
+    "pairs": 3
+   },
+   "F-10": {
+    "k_observed": 2.41,
+    "pairs": 2
+   },
+   "G-13": {
+    "k_observed": 2.375,
+    "pairs": 4
+   },
+   "G-9": {
+    "k_observed": 2.607,
+    "pairs": 3
+   },
+   "I-8": {
+    "k_observed": 2.605,
+    "pairs": 2
+   },
+   "PAKISTAN TOWN": {
+    "k_observed": 2.871,
+    "pairs": 3
+   }
+  }
+ },
+ "For Rent": {
+  "low": 2.57,
+  "mid": 2.92,
+  "high": 3.53,
+  "n_pairs": 15,
+  "evidence": {
+   "house_1kanal_ratio": 3.03,
+   "flats_median_ratio": 2.8
+  },
+  "locations": {}
+ }
+}
